@@ -1,0 +1,6 @@
+@GrafanaPrometheus_HostAddress = http://localhost:5269
+
+GET {{GrafanaPrometheus_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
